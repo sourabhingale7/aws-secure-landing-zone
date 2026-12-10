@@ -6,7 +6,7 @@ variable "name_prefix" {
 variable "securityhub_standards" {
   description = "Security Hub standards to subscribe to (path after 'standards/')"
   type        = list(string)
-  default     = [
+  default = [
     "aws-foundational-security-best-practices/v/1.0.0",
     "cis-aws-foundations-benchmark/v/3.0.0",
   ]

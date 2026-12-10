@@ -27,7 +27,7 @@ provider "aws" {
 
 locals {
   name_prefix = "${var.project}-${var.environment}"
-  tags        = {
+  tags = {
     Project     = var.project
     Environment = var.environment
     ManagedBy   = "terraform"

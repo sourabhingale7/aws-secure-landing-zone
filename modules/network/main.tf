@@ -4,6 +4,7 @@
 ###############################################################################
 
 data "aws_availability_zones" "available" {
+  #checkov:skip=CKV_AWS_394:Only the first az_count zones are used, so a newly added zone does not change the subnets.
   state = "available"
 }
 

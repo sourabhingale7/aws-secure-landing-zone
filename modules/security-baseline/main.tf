@@ -40,6 +40,7 @@ resource "aws_accessanalyzer_analyzer" "this" {
 
 # Threat detection from CloudTrail, VPC flow logs and DNS logs.
 resource "aws_guardduty_detector" "this" {
+  #checkov:skip=CKV2_AWS_3:Single-account baseline; with AWS Organizations, enable GuardDuty from a delegated administrator for all accounts and regions.
   enable                       = true
   finding_publishing_frequency = "FIFTEEN_MINUTES"
   tags                         = var.tags
